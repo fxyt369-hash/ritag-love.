@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إلى ريتاج ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#3b1028,#8d3159 55%,#d77b91);font-family:Tahoma,Arial,sans-serif;color:#fff;overflow-x:hidden}
+.card{width:min(100%,560px);padding:34px 26px;text-align:center;border:1px solid #ffffff55;border-radius:28px;background:#ffffff18;backdrop-filter:blur(12px);box-shadow:0 20px 60px #21071366}
+.heart{font-size:42px;animation:pulse 1.4s infinite}h1{margin:12px 0 20px;font-size:clamp(30px,7vw,44px)}p{font-size:18px;line-height:2.05;margin:0}
+.signature{margin-top:22px;font-size:20px;font-weight:bold;color:#ffe0e9}
+.float{position:fixed;bottom:-30px;font-size:22px;opacity:.65;animation:rise 9s linear infinite;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.15)}}@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="heart">❤️</div>
+  <h1>ريتاج حبيبتي 🥹</h1>
+  <p>عايز أقولك إنك من أجمل الحاجات اللي حصلت في حياتي، وإن وجودك جنبي بيفرق معايا أكتر ما تتخيلي. بحب تفاصيلك، ضحكتك، كلامك، وحتى أبسط الحاجات اللي بتعمليها. ❤️<br><br>
+  يمكن مش بعرف أوصفلك كل اللي جوايا، بس صدقيني إنتِ ليكي مكانة عندي محدش يقدر ياخدها. نفسي أشوفك دايمًا مبسوطة، وأكون سبب في ضحكتك، وأفضل جنبك في كل وقت حلو وصعب.<br><br>
+  ربنا يخليكي ليا يا ريتاج، وما يحرمنيش منك ولا من وجودك في حياتي. بحبك حب أكبر من أي كلام ممكن يتقال، وإنتِ عندي مش مجرد حبيبتي، إنتِ فرحتي وأجمل جزء في يومي. ❤️🫂</p>
+  <div class="signature">من قلبي ليكي ❤️</div>
+</div>
+<script>
+for(let i=0;i<18;i++){let e=document.createElement('div');e.className='float';e.textContent=['❤','💗','💕'][i%3];e.style.left=(Math.random()*100)+'vw';e.style.animationDelay=(Math.random()*9)+'s';e.style.animationDuration=(7+Math.random()*6)+'s';document.body.appendChild(e)}
+</script>
+</body>
+</html>
